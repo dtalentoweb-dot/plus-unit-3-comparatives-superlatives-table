@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Comparative Adjectives</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border-radius: 24px;
+      padding: 40px;
+      max-width: 860px;
+      width: 100%;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #fff;
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+      margin-bottom: 32px;
+      font-style: italic;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .col {
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .col-header {
+      padding: 18px 22px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    .col-short .col-header { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+    .col-long  .col-header { background: linear-gradient(135deg, #f093fb, #f5576c); }
+
+    .section {
+      padding: 20px 22px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .col-short .section { background: rgba(79,172,254,0.08); }
+    .col-long  .section { background: rgba(240,147,251,0.08); }
+
+    .section-label {
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .col-short .section-label { color: #4facfe; }
+    .col-long  .section-label { color: #f093fb; }
+
+    .words-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .word-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.4;
+    }
+
+    .word-chip .dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .col-short .dot { background: #4facfe; }
+    .col-long  .dot { background: #f093fb; }
+
+    .rule-box {
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #fff;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .col-short .rule-box {
+      background: linear-gradient(135deg, rgba(79,172,254,0.35), rgba(0,242,254,0.2));
+      border: 1px solid rgba(79,172,254,0.4);
+    }
+
+    .col-long .rule-box {
+      background: linear-gradient(135deg, rgba(240,147,251,0.35), rgba(245,87,108,0.2));
+      border: 1px solid rgba(240,147,251,0.4);
+    }
+
+    .rule-highlight {
+      font-size: 1.15rem;
+      display: block;
+      margin-top: 6px;
+    }
+
+    .col-short .rule-highlight { color: #00f2fe; }
+    .col-long  .rule-highlight { color: #f5576c; }
+
+    .examples-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .example-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ex-base {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.55);
+      min-width: 70px;
+      font-style: italic;
+    }
+
+    .ex-arrow { color: rgba(255,255,255,0.3); font-size: 0.9rem; }
+
+    .ex-result {
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 3px 12px;
+      border-radius: 20px;
+    }
+
+    .col-short .ex-result {
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: #0f3460;
+    }
+
+    .col-long .ex-result {
+      background: linear-gradient(135deg, #f093fb, #f5576c);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Comparative Adjectives</h1>
+    <p class="subtitle">Adjetivos Comparativos en Inglés</p>
+
+    <div class="grid">
+
+      <!-- SHORT COLUMN -->
+      <div class="col col-short">
+        <div class="col-header">⚡ Short</div>
+
+        <div class="section">
+          <div class="section-label">📌 When to use it</div>
+          <div class="words-list">
+            <div class="word-chip"><span class="dot"></span>One-syllable words<br><small style="opacity:0.55;margin-left:15px">Palabras de una sílaba</small></div>
+            <div class="word-chip"><span class="dot"></span>Two-syllable words ending in <strong>"-y"</strong><br><small style="opacity:0.55;margin-left:15px">Palabras de dos sílabas</small></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-label">📏 Rule</div>
+          <div class="rule-box">
+            Add <span class="rule-highlight">"-er"</span> to the adjective
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-label">✏️ Examples</div>
+          <div class="examples-list">
+            <div class="example-item">
+              <span class="ex-base">Hard</span>
+              <span class="ex-arrow">→</span>
+              <span class="ex-result">harder</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-base">Small</span>
+              <span class="ex-arrow">→</span>
+              <span class="ex-result">smaller</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LONG COLUMN -->
+      <div class="col col-long">
+        <div class="col-header">🔤 Long</div>
+
+        <div class="section">
+          <div class="section-label">📌 When to use it</div>
+          <div class="words-list">
+            <div class="word-chip"><span class="dot"></span>Words with <strong>more than two</strong> syllables</div>
+            <div class="word-chip"><span class="dot"></span>Two-syllable words <strong>NOT</strong> ending in "-y"</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-label">📏 Rule</div>
+          <div class="rule-box">
+            Put <span class="rule-highlight">"more"</span> before the adjective
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-label">✏️ Examples</div>
+          <div class="examples-list">
+            <div class="example-item">
+              <span class="ex-base">Intelligent</span>
+              <span class="ex-arrow">→</span>
+              <span class="ex-result">more intelligent</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-base">Expensive</span>
+              <span class="ex-arrow">→</span>
+              <span class="ex-result">more expensive</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
